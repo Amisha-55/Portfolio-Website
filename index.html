@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./src/output.css" rel="stylesheet">
+    <title>Personal Website</title>
+    <style>
+        /* div{
+        background-color: rgb(220, 200, 190);
+    } */
+
+        :root {
+            --primary-color: #f3f4f6;
+            --secondary-color: #ffb907;
+            --nav-color: #99a1af;
+            color: black;
+        }
+
+        .dark-theme {
+            --primary-color: #1f2229;
+            --secondary-color: #8d351d;
+            --nav-color: #a94022;
+            color: rgb(226, 131, 43);
+
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 107px;
+        }
+
+        nav ul {
+            display: flex;
+
+            /* justify-content: center; */
+            text-align: right;
+
+        }
+
+        nav ul li {
+            margin: 0px 23px;
+
+        }
+
+        .firstsection {
+            display: flex;
+            justify-content: space-around;
+        }
+
+        #photo {
+            margin: 88px;
+           
+
+        }
+        
+
+        nav ul li a:hover {
+            color: orangered;
+            
+        }
+
+        #icon {
+            display: flex;
+            /* justify-content: right; */
+            width: 30px;
+            cursor: pointer;
+            margin-left: 30px;
+            align-items: center;
+        }
+
+        body {
+            background-color: var(--primary-color);
+        }
+
+        nav {
+            background-color: var(--nav-color);
+        }
+
+        #rightsection {
+            background-color: var(--secondary-color);
+             overflow: hidden;
+        }
+        #rightsection img{
+            transition: all ease 1s;
+        }
+        #rightsection:hover img{
+            scale: 1.2;
+
+        }
+       .contact{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        align-items: center;
+        gap: 3rem;
+        padding-left: 30px;
+        margin-top: 130px;
+       }
+       .contact-text h2{
+        font-size: 90px;
+        line-height: 1;
+        text-align: center;
+       }
+       .contact-text h2 span{
+        color: #ffb907;
+       }
+       .contact-text h4{
+        margin: 15px 0;
+        color: #a94022;
+        font-size: 20px;
+        font-weight: 600;
+
+       }
+       .contact-text p{
+        color: #a94022;
+        font-size: 20px;
+        line-height: 30px;
+        margin-bottom: 2rem;
+       }
+       .contact-form form{
+        position: relative;
+       }
+       .contact-form form input,form textarea{
+        border: #99a1af;
+        outline: none;
+        width: 90%;
+        padding: 18px;
+        background: #ffb907;
+        color: #096c57;
+        font-size: 1rem;
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+        border-radius: 0.5rem;
+       }
+       .contact-form textarea{
+        resize: none;
+        height: 220px;
+       }
+       #MyButton{
+        border: #99a1af;
+        outline: none;
+        width: 90%;
+        padding: 18px;
+        background: #ffb907;
+        color: #096c57;
+        font-size: 1rem;
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+        border-radius: 0.5rem;
+       }
+       #clickButton{
+        border: #99a1af;
+        outline: none;
+        width: 30%;
+        padding: 18px;
+        background: #ffb907;
+        color: #096c57;
+        font-size: 1rem;
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+        border-radius: 0.5rem;
+        margin-top: 2rem;
+        margin-left: 5rem;
+       }
+       .counter p{
+        margin-left: 5rem;
+        font-weight: 600;
+        color: #e70c0c ;
+       }
+       .scrollarrow{
+        background: white;
+        position: fixed;
+        right: 15px;
+        top: 90%;
+        width: 30px;
+        border-radius: 50px;
+        display: flex;
+        align-items: center;
+        opacity: 0;
+        pointer-events: none;
+        transition: all .4s;
+
+        }
+       .scrollarrow.active{
+        pointer-events: auto;
+        opacity: 1;
+
+       }
+       
+    </style>
+</head>
+
+<body class="bg-gray-100">
+    <header>
+        <nav class="bg-gray-400">
+            <div class="left font-bold m-6 text-3xl ">Amisha Tripathy</div>
+            <div class="flex justify-around">
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/">About</a></li>
+                    <li><a href="/">Projects</a></li>
+                    <li><a href="/">Contact</a></li>
+
+                </ul>
+
+                <img src="moon-fill.png" id="icon">
+            </div>
+
+        </nav>
+    </header>
+    <main>
+        <section class="firstsection flex justify-around  ">
+            <div class="leftsection w-110 ">
+                <div class="font-extrabold text-8xl">Welcome</div>
+                <div class="font-medium mt-18 ml-3  ">My name is <div class=" text-3xl font-bold mt-3">Amisha Tripathy
+                    </div>
+                </div>
+                <div class="ml-3 mt-5 font-medium text-2xl  ">Designer, Front-end Developer</div>
+                <div class="font-medium mt-5 ml-3 italic">I design and code beautifully simple things, and I love what I
+                    do.</div>
+                <div class="font-medium ml-3 mt-5 italic"> College student on a mission to make the web prettier and
+                    snappier—one pixel at a time.😎</div>
+                <div class="mt-25 ml-3">
+                    <div>Contact me</div>
+                    <div>91-8984890040</div>
+                    <div>tripathyamisha3@gmail.com</div>
+                    <div>amisha55github.io</div>
+                </div>
+            </div>
+            <div class="rightsection w-150 bg-amber-500" id="rightsection">
+                <img src="lori photo 2.jpeg" id="photo" class="  rounded-full justify-around w-90">
+            </div>
+        </section>
+    </main>
+
+    <section class="counter">
+        <!-- <div class=" bg-amber-400 box-content  m-5  font-bold flex ">
+            <div class="p-4">Views</div>
+            <div class="p-4">0</div>
+            <div class="p-4">Times</div>
+        </div> -->
+
+        <button id="clickButton">Click Me!</button>
+        <p>Button clicked:<span id="display">Times</span></p>
+    </section>
+
+<section class="contact" id="contact">
+<div class="contact-text">
+    <h2>Contact<span>Me</span></h2>
+    <h4>Let's work together</h4>
+    <p>"I’m always excited to connect with like-minded individuals
+         and explore opportunities for collaboration. If you’re interested
+          in working together or have a project in mind, please don’t hesitate to reach out. Let’s create something great together!"</p>
+
+
+</div>
+<div class="contact-form">
+<form action="">
+<input type="" placeholder="Enter Your Name" required>
+<input type="email" placeholder="Enter Your Email" required>
+<input type="" placeholder="Enter Your Domain" required>
+<textarea name="" id="" cols="40" rows="10" placeholder="Enter Your Message" required></textarea>
+<!-- <input type="submit" value="submit" class="send"> -->
+<button id="MyButton">Sumbit</button>
+</form>
+</div>
+
+
+
+
+
+
+</section>
+<div class="scroll">
+<a href="#"><img src="arrow-up-circle-line.png" class="scrollarrow"> </a></div>
+
+
+
+
+
+
+
+
+    <script>
+        var icon = document.getElementById("icon");
+
+        icon.onclick = function () {
+            document.body.classList.toggle("dark-theme");
+            if (document.body.classList.contains("dark-theme")) {
+                icon.src = "sun-line.png";
+            } else {
+                icon.src = "moon-fill.png";
+            }
+
+        }
+        const button= document.getElementById('MyButton');
+        button.addEventListener('click', function(){
+            alert('Form is submitted!');
+        });
+
+        let count=0;
+        const clickbutton= document.getElementById("clickButton");
+        const display=document.getElementById("display");
+
+        clickButton.addEventListener("click",()=>{
+            count++;
+            display.textContent= count;
+        });
+    
+        const scrollarrow= document.querySelector(".scrollarrow");
+
+        window.addEventListener("scroll",()=>{
+            if(window.pageYOffset > 100){
+                scrollarrow.classList.add("active");
+            
+            }else{
+                scrollarrow.classList.remove("active");
+            }
+        }
+    );
+    </script>
+</body>
+
+</html>
